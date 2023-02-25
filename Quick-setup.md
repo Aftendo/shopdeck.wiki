@@ -11,7 +11,14 @@ But once it works, it works!
 - SciresM's SSL Patch (.ips patch added by Internal Loss) (https://github.com/InternalLoss/3DS-SSL-Patch)
 - Ideally, a Linux system (Ubuntu, Debian, Arch or others)
 
-# Note about Charles
+# Special note about the patch
+To be sure the patch will work, press SELECT on boot to access Luma3DS menu.
+
+Select "Enable loading external FIRMs and modules".
+
+It should now work.
+
+# Special note about Charles
 If Charles, when started, starts to record your PC networking activity, go to "Proxy", "Proxy Settings", and click on the "Windows" tab.
 
 You should see something similar to "Windows Proxy". Disable it. You should be good to go!
