@@ -9,7 +9,48 @@ But once it works, it works!
 - Git (https://git-scm.com)
 - Python 3.10+ (https://getpython.com)
 - SciresM's SSL Patch (.ips patch added by Internal Loss) (https://github.com/InternalLoss/3DS-SSL-Patch)
+- Ideally, a Linux system (Ubuntu, Debian, Arch or others)
+
+# Note about Charles
+If Charles, when started, starts to record your PC networking activity, go to "Proxy", "Proxy Settings", and click on the "Windows" tab.
+
+You should see something similar to "Windows Proxy". Disable it. You should be good to go!
 
 ## Instructions
 
-_wip_
+### Setup Charles
+1. Download ClCert.p12 from https://github.com/InternalLoss/3DS-SSL-Patch.
+2. Launch Charles. Click on "Proxy", then on "SSL Proxying Settings", then click on "Enable SSL Proxying" if not enabled by default.
+3. In the same window, click on "Add" in the "Include" column. Put * in host, and * in port, like this:
+
+![](https://media.discordapp.net/attachments/476072409330483220/1079021516001378444/image.png)
+
+4. Click on the "Client Certificates" tab. Click on "Create secure store". Put a password of your choice (remember it).
+5. Now, click on the "Add" button. Put * in host and in port like before, and your window should look like this:
+
+![](https://media.discordapp.net/attachments/476072409330483220/1079022809998700646/image.png)
+
+6. Press "Import P12".
+7. Navigate to the place where you put "ClCert.p12", and select it, and click OK.
+8. It should ask for a password. Put "3ds" as the password, and hit OK. Your window should look like this now:
+
+![](https://media.discordapp.net/attachments/476072409330483220/1079023301701148712/image.png)
+
+9. Press OK to finish the setup.
+### Setup your 3DS
+1. Be sure the SSL Patch is installed; if not, follow the instructions here: https://github.com/InternalLoss/3DS-SSL-Patch
+2. Power on your 3DS and launch System Settings.
+3. Go to Internet Settings.
+4. Select your connection, and click Modify.
+5. Go to the 2nd page, and hit "Proxy server"
+6. Enable the proxy server, and click "Proxy settings"
+7. Put your computer's local IP as host, and 8888 as the port.
+8. Save the connection with updated settings.
+9. Return to home menu.
+
+If you see a popup appear on your PC saying that a unknown client tried to connect to Charles, hit Allow. This is your 3DS connecting.
+
+If everything went well, you should see some requests to nintendo.net. If they succeed, then CONGRATS!, your console is now being recorded by Charles.
+
+### Setup Shopdeck
+_later_
