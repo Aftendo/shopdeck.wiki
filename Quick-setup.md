@@ -4,4 +4,12 @@ Even if it is "quick", its actually quite long to get it working.
 
 But once it works, it works!
 
-_instructions tomorrow_
+## Requirements
+- Charles proxy (https://charlesproxy.com)
+- Git (https://git-scm.com)
+- Python 3.10+ (https://getpython.com)
+- SciresM's SSL Patch (.ips patch added by Internal Loss) (https://github.com/InternalLoss/3DS-SSL-Patch)
+
+## Instructions
+
+_wip_
