@@ -69,4 +69,7 @@ If you have issues, however, join this discord server and ask for help in #suppo
 5. Now, let's setup the server. Go to shopdeck/settings.py and start modifying things as your liking. BE SURE TO CHANGE THE KEY!!!!
 6. Once you've done necessary modifications, type `python manage.py makemigrations` and `python manage.py makemigrations shopdeckdb` to prepare database migration.
 7. Now, to migrate the database: `python manage.py migrate`.
-_more instructions later_
+8. Download mkcert, to generate development certificates: https://github.com/FiloSottile/mkcert/releases/
+9. Open a terminal where you put mkcert.
+10. Execute this command: `[mkcert file] [your computer local ip address]`
+11. It should now generate 2 files: a [ip].pem file and a [ip]-key.pem file.
