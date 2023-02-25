@@ -73,3 +73,5 @@ If you have issues, however, join this discord server and ask for help in #suppo
 9. Open a terminal where you put mkcert.
 10. Execute this command: `[mkcert file] [your computer local ip address]`
 11. It should now generate 2 files: a [ip].pem file and a [ip]-key.pem file.
+
+_this is all for today_
