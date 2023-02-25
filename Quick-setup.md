@@ -52,5 +52,7 @@ If you see a popup appear on your PC saying that a unknown client tried to conne
 
 If everything went well, you should see some requests to nintendo.net. If they succeed, then CONGRATS!, your console is now being recorded by Charles.
 
+If you have issues, however, join this discord server and ask for help in #support: https://discord.com/invite/WHrpZvVgdK
+
 ### Setup Shopdeck
 _later_
