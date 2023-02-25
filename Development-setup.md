@@ -73,5 +73,9 @@ If you have issues, however, join this discord server and ask for help in #suppo
 9. Open a terminal where you put mkcert.
 10. Execute this command: `[mkcert file] [your computer local ip address]`
 11. It should now generate 2 files: a [ip].pem file and a [ip]-key.pem file.
+12. Now, move those files to the shopdeck directory.
+13. Now, let's create your admin account. Create a terminal in the shopdeck directory, and execute: `python manage.py createsuperuser`.
+14. Let's execute both servers now! On the same terminal, type: `python3 manage.py runserver_plus --cert-file [your pem file] --key-file [your pem key file] [your local ip address]:9000`
+15. Open a new terminal in the shopdeck directory, and run: `flask --app main run --cert [your pem file] --key [your pem key file] -h [your local ip address] -p 8000`
 
-_this is all for today, more instructions tomorrow_
+Now both server should run!
