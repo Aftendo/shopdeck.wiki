@@ -79,3 +79,6 @@ If you have issues, however, join this discord server and ask for help in #suppo
 15. Open a new terminal in the shopdeck directory, and run: `flask --app main run --cert [your pem file] --key [your pem key file] -h [your local ip address] -p 8000`
 
 Now both server should run!
+
+### Configure Charles with Shopdeck
+_later_
