@@ -4,6 +4,8 @@ Even if it is "quick", its actually quite long to get it working.
 
 But once it works, it works!
 
+_Estimated time: 1 to 2 hours_
+
 ## Requirements
 - Charles proxy (https://charlesproxy.com)
 - Git (https://git-scm.com)
@@ -44,6 +46,7 @@ You should see something similar to "Windows Proxy". Disable it. You should be g
 ![](https://media.discordapp.net/attachments/476072409330483220/1079023301701148712/image.png)
 
 9. Press OK to finish the setup.
+10. Press OK again.
 ### Setup your 3DS
 1. Be sure the SSL Patch is installed; if not, follow the instructions here: https://github.com/InternalLoss/3DS-SSL-Patch
 2. Power on your 3DS and launch System Settings.
@@ -67,18 +70,46 @@ If you have issues, however, join this discord server and ask for help in #suppo
 3. Now, get into the repository: `cd shopdeck`
 4. To install dependencies, put the following command: `python -m pip install -r requirements.txt`
 5. Now, let's setup the server. Go to shopdeck/settings.py and start modifying things as your liking. BE SURE TO CHANGE THE KEY!!!!
-6. Once you've done necessary modifications, type `python manage.py makemigrations` and `python manage.py makemigrations shopdeckdb` to prepare database migration.
-7. Now, to migrate the database: `python manage.py migrate`.
-8. Download mkcert, to generate development certificates: https://github.com/FiloSottile/mkcert/releases/
-9. Open a terminal where you put mkcert.
-10. Execute this command: `[mkcert file] [your computer local ip address]`
-11. It should now generate 2 files: a [ip].pem file and a [ip]-key.pem file.
-12. Now, move those files to the shopdeck directory.
-13. Now, let's create your admin account. Create a terminal in the shopdeck directory, and execute: `python manage.py createsuperuser`.
-14. Let's execute both servers now! On the same terminal, type: `python3 manage.py runserver_plus --cert-file [your pem file] --key-file [your pem key file] [your local ip address]:9000`
-15. Open a new terminal in the shopdeck directory, and run: `flask --app main run --cert [your pem file] --key [your pem key file] -h [your local ip address] -p 8000`
+6. Go to the end of the file. In SOAP_URL, put "https://ecs.c.shop.nintendowifi.net", and for METADATA_API_URL, put "https://ninja.ctr.shop.nintendowifi.net".
+7. Once you've done necessary modifications, type `python manage.py makemigrations` and `python manage.py makemigrations shopdeckdb` to prepare database migration.
+8. Now, to migrate the database: `python manage.py migrate`.
+9. Download mkcert, to generate development certificates: https://github.com/FiloSottile/mkcert/releases/
+10. Open a terminal where you put mkcert.
+11. Execute this command: `[mkcert file] [your computer local ip address]`
+12. It should now generate 2 files: a [ip].pem file and a [ip]-key.pem file.
+13. Now, move those files to the shopdeck directory.
+14. Now, let's create your admin account. Create a terminal in the shopdeck directory, and execute: `python manage.py createsuperuser`.
+15. Let's execute both servers now! On the same terminal, type: `python3 manage.py runserver_plus --cert-file [your pem file] --key-file [your pem key file] [your local ip address]:9000`
+16. Open a new terminal in the shopdeck directory, and run: `flask --app main run --cert [your pem file] --key [your pem key file] -h [your local ip address] -p 8000`
 
 Now both server should run!
 
 ### Configure Charles with Shopdeck
-_later_
+1. Open Charles if it isn't yet.
+2. Go to "Tools", "Rewrite" and click on "Enable rewrite".
+3. Click "Add".
+4. Now, click "Add" in "Location".
+5. Put * in all fields, like this:
+
+![](https://media.discordapp.net/attachments/476072409330483220/1079037881642913822/image.png)
+
+6. Click "Add" here:
+
+![](https://media.discordapp.net/attachments/476072409330483220/1079038517251952650/image.png)
+
+You should see a windows like this:
+
+![](https://media.discordapp.net/attachments/476072409330483220/1079038745711476957/image.png)
+
+7. Click on Type, and select URL.
+8. In "Match", click on "Value", and put "https://ecs.c.shop.nintendowifi.net".
+9. In "Replace", click on "Value", and put "https://[your local ip address]:8000"
+10. Press OK.
+11. Repeat the same process again, but for Match put "https://ninja.ctr.shop.nintendo.net", and for Replace put "https://[your local ip address]:9000".
+12. Press OK.
+13. Press OK again.
+
+# DONE!
+You can now open the Nintendo eShop on your 3DS, and your console should connect to your local Shopdeck server.
+
+If not, get help here in #support: https://discord.com/invite/WHrpZvVgdK with your problem.
