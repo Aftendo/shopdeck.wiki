@@ -62,4 +62,11 @@ If everything went well, you should see some requests to nintendo.net. If they s
 If you have issues, however, join this discord server and ask for help in #support: https://discord.com/invite/WHrpZvVgdK
 
 ### Setup Shopdeck
-_later_
+1. Open a terminal.
+2. Launch the following command to clone the repository `git clone https://github.com/LetsShop3DS/shopdeck`.
+3. Now, get into the repository: `cd shopdeck`
+4. To install dependencies, put the following command: `python -m pip install -r requirements.txt`
+5. Now, let's setup the server. Go to shopdeck/settings.py and start modifying things as your liking. BE SURE TO CHANGE THE KEY!!!!
+6. Once you've done necessary modifications, type `python manage.py makemigrations` and `python manage.py makemigrations shopdeckdb` to prepare database migration.
+7. Now, to migrate the database: `python manage.py migrate`.
+_more instructions later_
