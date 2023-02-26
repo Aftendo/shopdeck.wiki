@@ -81,6 +81,7 @@ If you have issues, however, join this discord server and ask for help in #suppo
 14. Now, let's create your admin account. Create a terminal in the shopdeck directory, and execute: `python manage.py createsuperuser`.
 15. Let's execute both servers now! On the same terminal, type: `python3 manage.py runserver_plus --cert-file [your pem file] --key-file [your pem key file] [your local ip address]:9000`
 16. Open a new terminal in the shopdeck directory, and run: `flask --app main run --cert [your pem file] --key [your pem key file] -h [your local ip address] -p 8000`
+**Note: if flask is not recognized as a program, replace `flask` by `python -m flask.`**
 
 Now both server should run!
 
