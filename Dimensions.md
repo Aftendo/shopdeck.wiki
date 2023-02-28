@@ -19,4 +19,4 @@ All movies have to be in the moflex format, a proprietary format by NERD (Ninten
 
 You can convert a mp4 to a moflex using Mobiclip Multicore Encoder, available by registering on Nintendo's development portal.
 
-The moflex file must be in 5:4, or 800x400px, else the eShop will just load the video indefinitely.
+The moflex file must be 800x400px, else the eShop will just load the video indefinitely.
