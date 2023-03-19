@@ -62,6 +62,8 @@ If you see a popup appear on your PC saying that a unknown client tried to conne
 
 If everything went well, you should see some requests to nintendo.net. If they succeed, then CONGRATS!, your console is now being recorded by Charles.
 
+If it doesn't work, however, remove the proxy settings, go to the 3DS internet browser, write in the address bar "http://[ip]:8888/", replacing "[ip]" with your local ip address, and you should get the unknown client popup to accept. Finally, go back to connection settings and put your proxy settings back, it should now work.
+
 If you have issues, however, join this discord server and ask for help in #support: https://discord.com/invite/WHrpZvVgdK
 
 ### Setup Shopdeck
