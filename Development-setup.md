@@ -1,3 +1,6 @@
+# WARNING: THIS GUIDE IS OUTDATED. DO NOT FOLLOW IT UNTIL IT GETS UPDATED.
+# FOLLOWING THIS GUIDE WILL GIVE YOU A BROKEN INSTALL.
+
 If you are here, then you want to setup Shopdeck under a quick setup!
 
 Even if it is "quick", its actually quite long to get it working.
