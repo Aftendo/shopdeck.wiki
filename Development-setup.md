@@ -11,7 +11,7 @@ _Estimated time: 1 to 2 hours_
 # IMPORTANT!
 When you will connect to  your local Shopdeck server, ALL of your downloaded software from the official Nintendo eShop servers is going to be hidden. To show them again, use [faketik](https://github.com/ihaveamac/faketik/releases/latest/). 
 
-Put the .3dsx file inside the "3ds" folder inside your hacked 3DS SD card, then boot your 3DS with the SD card inserted., launch Homebrew Launcher, and launch "faketik".
+Put the .3dsx file inside the "3ds" folder inside your hacked 3DS SD card, then boot your 3DS with the SD card inserted, launch Homebrew Launcher, and launch "faketik".
 
 ## Requirements
 - Charles proxy (https://charlesproxy.com)
