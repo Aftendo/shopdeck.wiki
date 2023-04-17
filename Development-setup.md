@@ -1,6 +1,3 @@
-# WARNING: THIS GUIDE IS OUTDATED. DO NOT FOLLOW IT UNTIL IT GETS UPDATED.
-# FOLLOWING THIS GUIDE WILL GIVE YOU A BROKEN INSTALL.
-
 If you are here, then you want to setup Shopdeck under a quick setup!
 
 Even if it is "quick", its actually quite long to get it working.
@@ -8,6 +5,9 @@ Even if it is "quick", its actually quite long to get it working.
 But once it works, it works!
 
 _Estimated time: 1 to 2 hours_
+
+# IMPORTANT!
+When you will connect to  your local Shopdeck server, ALL of your downloaded software from the official Nintendo eShop servers are going to be hidden. To show them again, use [faketik](https://github.com/ihaveamac/faketik) (follow instructions on README).
 
 ## Requirements
 - Charles proxy (https://charlesproxy.com)
@@ -120,3 +120,12 @@ You should see a windows like this:
 You can now open the Nintendo eShop on your 3DS, and your console should connect to your local Shopdeck server.
 
 If not, get help here in #support: https://discord.com/invite/WHrpZvVgdK with your problem.
+## But...
+We need to activate your Shopdeck account.
+
+**For this step to work, you need to connect your 3DS to your Shopdeck server first.**
+
+Right now, if you go to your browser and type https://[your local ip address]:9000 in your favorite web browser, and you connect to your admin account, it will say "Your account is misconfigured. Contact an admin. It is not currently usable.".
+
+To fix this error, go to /admin/, then go to Users, and select your user. Then, search for the Linked DS field, click on it, and find your console in the dropdown list.
+
