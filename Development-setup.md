@@ -131,5 +131,7 @@ We need to activate your Shopdeck account.
 
 Right now, if you go to your browser and type https://[your local ip address]:9000 in your favorite web browser, and you connect to your admin account, it will say "Your account is misconfigured. Contact an admin. It is not currently usable.".
 
-To fix this error, go to /admin/, then go to Users, and select your user. Then, search for the Linked DS field, click on it, and find your console in the dropdown list.
+To fix this error, go to /admin/, then go to Users, and select your user. Then, search for the Linked DS field, click on it, and find your console in the dropdown list. Then, click on Save, and click View Site.
+
+Welcome to Shopdeck!
 
