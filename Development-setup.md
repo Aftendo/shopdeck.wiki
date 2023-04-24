@@ -23,7 +23,7 @@ Put the .3dsx file inside the "3ds" folder inside your hacked 3DS SD card, then 
 # Special note about the patch
 To be sure the patch will work, press SELECT on boot to access Luma3DS menu.
 
-Select "Enable loading external FIRMs and modules".
+Select "Enable loading external FIRMs and modules" and "Enable game patching".
 
 It should now work.
 
